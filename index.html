@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="בלאבלא סטודיו — עיצוב ופיתוח אתרים מודרניים, דפי נחיתה ומוצרים דיגיטליים." />
+  <title>בלאבלא סטודיו | עיצוב ופיתוח אתרים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- רקע דקורטיבי -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- סרגל ניווט -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#top" class="logo" aria-label="חזרה לראש העמוד">
+        <span class="logo-mark">ב</span>
+        <span class="logo-text">בלאבלא<span class="accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="ניווט ראשי">
+        <a href="#services">שירותים</a>
+        <a href="#portfolio">עבודות</a>
+        <a href="#process">תהליך</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="החלפת מצב תאורה" title="החלפת מצב תאורה">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm hide-mobile">בואו נדבר</a>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="badge">
+            <span class="badge-dot"></span>
+            זמינים לפרויקטים חדשים ל-2026
+          </span>
+          <h1>
+            בונים אתרים <span class="gradient-text">מהירים, חדים</span>
+            שעובדים בשבילך.
+          </h1>
+          <p class="hero-subtitle">
+            אנחנו הופכים רעיונות למוצרים דיגיטליים מלוטשים — מדפי נחיתה ממירים ועד אתרי תדמית ואפליקציות ווב בהתאמה אישית מלאה לעברית.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">להתחיל פרויקט</a>
+            <a href="#portfolio" class="btn btn-ghost">לצפייה בעבודות</a>
+          </div>
+
+          <div class="stats" aria-label="נתונים מרכזיים">
+            <div class="stat">
+              <span class="stat-num" data-target="48">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">פרויקטים שהושקו</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="99">0</span><span class="stat-suffix">%</span>
+              <span class="stat-label">ציון מהירות וביצועים</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="14">0</span><span class="stat-suffix"> ימים</span>
+              <span class="stat-label">זמן ממוצע לאוויר</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="browser-mock">
+            <div class="browser-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="browser-url">blabla.studio</span>
+            </div>
+            <div class="browser-body">
+              <div class="mock-card mock-hero">
+                <div class="mock-line w-40 accent-bg"></div>
+                <div class="mock-line w-90 lg"></div>
+                <div class="mock-line w-70"></div>
+                <div class="mock-pills">
+                  <span class="mock-pill primary"></span>
+                  <span class="mock-pill"></span>
+                </div>
+              </div>
+              <div class="mock-row">
+                <div class="mock-mini">
+                  <div class="mock-icon purple"></div>
+                  <div class="mock-line w-70"></div>
+                  <div class="mock-line w-50 muted"></div>
+                </div>
+                <div class="mock-mini">
+                  <div class="mock-icon cyan"></div>
+                  <div class="mock-line w-70"></div>
+                  <div class="mock-line w-50 muted"></div>
+                </div>
+              </div>
+              <div class="mock-chart" aria-hidden="true">
+                <span style="height: 40%"></span>
+                <span style="height: 62%"></span>
+                <span style="height: 50%"></span>
+                <span style="height: 82%"></span>
+                <span style="height: 70%"></span>
+                <span style="height: 96%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- שירותים -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">מה אנחנו עושים</span>
+          <h2>פתרונות דיגיטליים מקצה לקצה</h2>
+          <p>שילוב של עיצוב מוקפד, קוד נקי וחוויית משתמש חלקה בכל מסך.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon icon-purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>אתרי תדמית ודפי נחיתה</h3>
+            <p>אתרים מהירים עם היררכיה ברורה, אנימציות עדינות והנעה מדויקת לפעולה.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>פיתוח פרונטאנד מודרני</h3>
+            <p>קוד רספונסיבי, נגיש ונקי שנטען במהירות שיא ומוכן לצמיחה עתידית.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+            </div>
+            <h3>עיצוב UI/UX בעברית</h3>
+            <p>טיפוגרפיה עברית חדה, תמיכה מלאה ב-RTL ועיצוב שנראה טוב גם במובייל וגם בדסקטופ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- עבודות -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">תיק עבודות</span>
+          <h2>פרויקטים נבחרים</h2>
+          <p>בחרו קטגוריה כדי לסנן או לחצו על כרטיס לצפייה בפרטים.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="סינון פרויקטים">
+          <button class="filter-btn active" type="button" data-filter="all">הכול</button>
+          <button class="filter-btn" type="button" data-filter="landing">דפי נחיתה</button>
+          <button class="filter-btn" type="button" data-filter="app">אפליקציות ווב</button>
+          <button class="filter-btn" type="button" data-filter="brand">אתרי תדמית</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <article class="project-card reveal" data-category="landing" data-title="קמפיין השקה ל-NovaPay" data-desc="דף נחיתה ממיר לאפליקציית תשלומים חכמה, כולל אנימציות גלילה וטופס הרשמה מהיר לרשימת ההמתנה." data-tags="HTML,CSS,JS,RTL">
+            <div class="project-thumb thumb-1">
+              <span class="project-tag">דף נחיתה</span>
+            </div>
+            <div class="project-info">
+              <h3>NovaPay — השקה</h3>
+              <p>עמוד נחיתה חד עם יחס המרה של 11.4%.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app" data-title="דשבורד ניהול משימות Pulse" data-desc="ממשק ניהול אינטראקטיבי לצוותים עם מצב כהה/בהיר, סינון חכם ומעקב אחר יעדים בזמן אמת." data-tags="UI/UX,Dashboard,Web App">
+            <div class="project-thumb thumb-2">
+              <span class="project-tag">אפליקציית ווב</span>
+            </div>
+            <div class="project-info">
+              <h3>Pulse — דשבורד צוותי</h3>
+              <p>מערכת נקייה ומהירה לניהול פרויקטים ומשימות.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="brand" data-title="סטודיו אדריכלות קו" data-desc="אתר תדמית מינימליסטי למשרד אדריכלים בתל אביב עם גלריית פרויקטים מסודרת ומצגת מלאה." data-tags="תדמית,רספונסיבי,RTL">
+            <div class="project-thumb thumb-3">
+              <span class="project-tag">אתר תדמית</span>
+            </div>
+            <div class="project-info">
+              <h3>סטודיו קו — אדריכלות</h3>
+              <p>שפה חזותית נקייה שמציגה את הפרויקטים בקדמת הבמה.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- תהליך -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">איך עובדים</span>
+          <h2>שלושה שלבים מהרעיון לאוויר</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h3>אפיון ותכנון</h3>
+            <p>מגדירים מטרות, קהל יעד ומבנה עמודים ברור תוך שיחה ממוקדת אחת.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">02</span>
+            <h3>עיצוב ופיתוח</h3>
+            <p>בונים גרסה חיה ואינטראקטיבית שאפשר לבדוק ישירות בדפדפן ובנייד.</p>
+          </div>
+          <div class="step-card reveal">
+            <span class="step-num">03</span>
+            <h3>השקה וחיבור</h3>
+            <p>בדיקות ביצועים, נגישות והעלאה ל-GitHub ולשרת כדי שתהיו באוויר בלי כאב ראש.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- יצירת קשר -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">יצירת קשר</span>
+          <h2>מוכנים לבנות משהו חדש?</h2>
+          <p>השאירו פרטים קצרים ונחזור אליכם עם הצעה ברורה ולוח זמנים ריאלי.</p>
+          <ul class="contact-list">
+            <li><strong>מייל:</strong> hello@blabla.studio</li>
+            <li><strong>מיקום:</strong> תל אביב / אונליין</li>
+            <li><strong>זמינות:</strong> ראשון–חמישי, 09:00–18:00</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">שם מלא</label>
+            <input id="name" name="name" type="text" placeholder="לדוגמה: דנה לוי" required />
+            <span class="field-error" id="nameError"></span>
+          </div>
+          <div class="field">
+            <label for="email">אימייל</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required />
+            <span class="field-error" id="emailError"></span>
+          </div>
+          <div class="field">
+            <label for="message">על הפרויקט</label>
+            <textarea id="message" name="message" rows="4" placeholder="ספרו בקצרה מה תרצו לבנות..." required></textarea>
+            <span class="field-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">שליחת הודעה</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> בלאבלא סטודיו. כל הזכויות שמורות.</p>
+      <a href="#top" class="back-top">חזרה למעלה ↑</a>
+    </div>
+  </footer>
+
+  <!-- מודאל פרטי פרויקט -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" type="button" aria-label="סגירת חלון">×</button>
+      <span class="eyebrow" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <a href="#contact" class="btn btn-primary btn-sm" id="modalCta">רוצה פרויקט דומה</a>
+    </div>
+  </div>
+
+  <!-- התראה -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
